@@ -3487,7 +3487,7 @@ const mockMediaData = [
   },
   {
     _id: 412,
-    name: "Grand Theft Auto V",
+    name: "Grand Theft Auto V (GTA 5)",
     startTime: new Date("01/02/2023"),
     endTime: new Date("01/23/2023"),
     type: mediaTypes.videogame,
@@ -5149,7 +5149,7 @@ const mockMediaData = [
     name: "Baldur's Gate 3 solo",
     nodes: [
       {
-        startTime: new Date("2/14/2024"),
+        startTime: new Date("2/14/2025"),
         endTime: null,
       },
     ],
@@ -5661,8 +5661,8 @@ const mockMediaData = [
   {
     _id: 657,
     name: "Only Murders in the Building S5",
-    startTime: new Date("10/8/2024"),
-    endTime: new Date("10/29/2024"),
+    startTime: new Date("10/8/2025"),
+    endTime: new Date("10/29/2025"),
     type: mediaTypes.tv,
   },
   {
@@ -5832,13 +5832,13 @@ const mockMediaData = [
     endTime: new Date("12/28/2025"),
     type: mediaTypes.podcast,
   },
-  {
-    _id: 677,
-    name: "Lord of Mysteries",
-    startTime: new Date("12/11/2025"),
-    endTime: null,
-    type: mediaTypes.tv,
-  },
+  // {
+  //   _id: 677,
+  //   name: "Lord of Mysteries",
+  //   startTime: new Date("12/11/2025"),
+  //   endTime: null,
+  //   type: mediaTypes.tv,
+  // },
   {
     _id: 678,
     name: "The Man Who Died Twice",
@@ -6045,20 +6045,20 @@ const mockMediaData = [
     endTime: new Date("4/17/2026"),
     type: mediaTypes.tv,
   },
-  {
-    _id: 705,
-    name: "Big Mistakes",
-    startTime: new Date("4/9/2026"),
-    endTime: null,
-    type: mediaTypes.tv,
-  },
-  {
-    _id: 706,
-    name: "The Miniature Wife",
-    startTime: new Date("4/12/2026"),
-    endTime: null,
-    type: mediaTypes.tv,
-  },
+  // {
+  //   _id: 705,
+  //   name: "Big Mistakes",
+  //   startTime: new Date("4/9/2026"),
+  //   endTime: null,
+  //   type: mediaTypes.tv,
+  // },
+  // {
+  //   _id: 706,
+  //   name: "The Miniature Wife",
+  //   startTime: new Date("4/12/2026"),
+  //   endTime: null,
+  //   type: mediaTypes.tv,
+  // },
   {
     _id: 707,
     name: "Arcanum Unbounded",
@@ -6078,7 +6078,7 @@ const mockMediaData = [
     name: "The King is Watching",
     startTime: new Date("4/15/2026"),
     endTime: new Date("4/28/2026"),
-    endTime: null,
+    // endTime: null,
     type: mediaTypes.videogame,
   },
   {
@@ -6225,6 +6225,10 @@ const mockMediaData = [
         startTime: new Date("6/24/2026"),
         endTime: null,
       },
+      // {
+      //   startTime: new Date("12/1/2026"),
+      //   endTime: null,
+      // },
     ],
     type: mediaTypes.videogame,
   },
@@ -6259,7 +6263,7 @@ const mockMediaData = [
       },
       {
         startTime: new Date("11/12/2026"),
-        endTime: null,
+        endTime: new Date("12/1/2026"),
       },
     ],
     type: mediaTypes.tv,
@@ -6389,7 +6393,7 @@ const mockMediaData = [
     _id: 746,
     name: "The Adventure Zone: Steeplechase",
     startTime: new Date("10/4/2026"),
-    endTime: null,
+    endTime: new Date("11/28/2026"),
     type: mediaTypes.podcast,
   },
   {
@@ -6438,7 +6442,7 @@ const mockMediaData = [
     _id: 753,
     name: "Onimusha: Way of the Sword",
     startTime: new Date("11/8/2026"),
-    endTime: null,
+    endTime: new Date("12/9/2026"),
     type: mediaTypes.videogame,
   },
   {
@@ -6448,6 +6452,65 @@ const mockMediaData = [
     endTime: new Date("11/18/2026"),
     type: mediaTypes.tv,
   },
+  {
+    _id: 755,
+    name: "The Legend of Zelda: Ocarina of Time Remake",
+    startTime: new Date("11/21/2026"),
+    endTime: new Date("11/28/2026"),
+    type: mediaTypes.videogame,
+  },
+  {
+    _id: 756,
+    name: "Game Changer S8",
+    startTime: new Date("11/24/2026"),
+    endTime: new Date("11/27/2026"),
+    type: mediaTypes.tv,
+  },
+  {
+    _id: 757,
+    name: "Jade War",
+    startTime: new Date("11/21/2026"),
+    endTime: null,
+    type: mediaTypes.book,
+  },
+  {
+    _id: 758,
+    name: "Dimension 20: Mentopolis",
+    startTime: new Date("11/26/2026"),
+    endTime: new Date("12/11/2026"),
+    type: mediaTypes.podcast,
+  },
+  {
+    _id: 759,
+    name: "Love Island UK S8",
+    startTime: new Date("11/21/2026"),
+    endTime: new Date("11/28/2026"),
+    type: mediaTypes.tv,
+  },
+  {
+    _id: 760,
+    name: "Fool Night",
+    startTime: new Date("12/2/2026"),
+    endTime: null,
+    type: mediaTypes.tv,
+  },
+  {
+    _id: 761,
+    name: "Grand Theft Auto VI (GTA 6)",
+    startTime: new Date("12/07/2026"),
+    endTime: null,
+    type: mediaTypes.videogame,
+  },
+  {
+    _id: 762,
+    name: "Dimension 20: A Court of Fey & Flowers",
+    startTime: new Date("12/12/2026"),
+    endTime: null,
+    type: mediaTypes.podcast,
+  },
+
+  
+  
 
   // TESTING
 
